@@ -6,7 +6,7 @@ import com.company.smarttaskmanager.responseDto.AuthResponse;
 import com.company.smarttaskmanager.service.AuthService;
 import org.springframework.web.bind.annotation.*;
 
-@CrossOrigin(origins = "http://localhost:5173") // adjust if your frontend origin is different
+@CrossOrigin(origins = "http://localhost:5173")
 @RestController
 @RequestMapping("/api/auth")
 public class AuthController {

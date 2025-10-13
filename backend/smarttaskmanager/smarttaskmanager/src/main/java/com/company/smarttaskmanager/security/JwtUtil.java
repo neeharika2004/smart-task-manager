@@ -18,7 +18,6 @@ public class JwtUtil {
     private long expirationMs;
 
     private Key getSigningKey() {
-        // secretKey must be long enough (min recommended 32 bytes)
         return Keys.hmacShaKeyFor(secretKey.getBytes());
     }
 
